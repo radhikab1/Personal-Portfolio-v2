@@ -1,0 +1,30 @@
+/* Top navigation, hero, buttons and portrait */
+/* top nav */
+nav{display:flex;justify-content:space-between;align-items:center;padding-block:24px;gap:16px;flex-wrap:wrap}
+.mark{font:800 18px var(--display);letter-spacing:-.01em;color:var(--fg);text-decoration:none}
+.mark b{color:var(--accent)}
+nav ul{display:flex;gap:6px 22px;flex-wrap:wrap;list-style:none;margin:0;padding:0;font:500 13px var(--mono)}
+nav ul a{color:var(--muted);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+nav ul a:hover{color:var(--fg);border-color:var(--accent)}
+
+/* intro */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:56px;align-items:center;padding-block:32px 72px}
+.eyebrow{font:500 13px var(--mono);color:var(--accent);letter-spacing:.1em;text-transform:uppercase;margin:0 0 16px}
+h1{font:800 clamp(44px,7.5vw,88px)/.95 var(--display);letter-spacing:-.035em;margin:0 0 24px;text-wrap:balance}
+h1 span{color:var(--accent)}
+.intro{font-size:19px;color:var(--muted);max-width:50ch;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;font:500 14px var(--mono);text-decoration:none;
+  border:1.5px solid var(--fg);color:var(--fg);background:transparent;cursor:pointer;transition:transform .15s,background .15s,color .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
+.email-line{margin:16px 0 0;font:400 13px var(--mono);color:var(--muted);overflow-wrap:anywhere}
+.email-line span{user-select:all;color:var(--fg)}
+.portrait{position:relative;justify-self:center;width:100%;max-width:320px}
+.portrait::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--accent);border-radius:999px 999px 24px 24px}
+.portrait::after{content:"";position:absolute;inset:0;border-radius:999px 999px 24px 24px;background:var(--bg2);z-index:0}
+.portrait .frame{position:relative;z-index:1;aspect-ratio:4/5;border-radius:999px 999px 24px 24px;overflow:hidden;box-shadow:var(--shadow);
+  background:var(--accent);color:var(--accent-fg);display:grid;place-items:center;font:800 96px var(--display)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+#copy.btn{background:var(--bg2);border-color:var(--line);color:var(--muted)}
+@media (hover:hover){#copy.btn:hover{background:var(--line);border-color:var(--line);color:var(--fg);box-shadow:none;transform:none}}
