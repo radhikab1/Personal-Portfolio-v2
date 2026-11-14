@@ -1,0 +1,10 @@
+/* Design tokens: colors, fonts, light and dark themes */
+:root{
+  --bg:#EEF1F6; --bg2:#E3E8F2; --surface:#FFFFFF; --fg:#16192B; --muted:#5B6279; --line:#D5DAE6;
+  --accent:#C6365F; --accent-soft:#F8DCE4; --accent-fg:#FFFFFF; --shadow:0 10px 30px -14px rgba(22,25,43,.25);
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1220;--bg2:#171B30;--surface:#181D33;--fg:#EDEFF8;--muted:#9AA2BD;--line:#2A3050;--accent:#FF7C97;--accent-soft:#3A2030;--accent-fg:#26101A;--shadow:0 10px 30px -14px rgba(0,0,0,.6);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F1220;--bg2:#171B30;--surface:#181D33;--fg:#EDEFF8;--muted:#9AA2BD;--line:#2A3050;--accent:#FF7C97;--accent-soft:#3A2030;--accent-fg:#26101A;--shadow:0 10px 30px -14px rgba(0,0,0,.6);color-scheme:dark}
