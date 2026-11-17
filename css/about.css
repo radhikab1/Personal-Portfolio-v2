@@ -1,0 +1,5 @@
+/* About section stat tiles */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+.stats div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:4px}
+.stats b{font:800 34px/1 var(--display);color:var(--accent);letter-spacing:-.02em}
+.stats span{font-size:14px;color:var(--muted);line-height:1.4}
