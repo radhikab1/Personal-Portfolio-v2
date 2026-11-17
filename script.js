@@ -8,7 +8,7 @@ var CONFIG = {
 
 function $(id) { return document.getElementById(id); }
 
-// Contact links (hero and contact banner)
+// Contact links (header and contact banner)
 ["gh", "gh2"].forEach(function (id) { if ($(id)) $(id).href = CONFIG.github; });
 ["li", "li2"].forEach(function (id) { if ($(id)) $(id).href = CONFIG.linkedin; });
 ["mail", "mail2"].forEach(function (id) { if ($(id)) $(id).href = "mailto:" + CONFIG.email; });
