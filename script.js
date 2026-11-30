@@ -3,7 +3,7 @@ var CONFIG = {
   github: "https://github.com/radhikab1",
   linkedin: "https://www.linkedin.com/in/radhika-bajaj01/",
   email: "radhika3663@gmail.com",
-  photo: "assets/photo.jpg"
+  photo: "assets/photo.jpeg"
 };
 
 function $(id) { return document.getElementById(id); }
