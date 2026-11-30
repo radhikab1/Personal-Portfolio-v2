@@ -1,0 +1,17 @@
+/* Timeline, tags, and role/education entries with logos */
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 28px;position:relative;display:flex;flex-direction:column;gap:32px}
+.timeline::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.timeline>li{position:relative}
+.timeline>li::before{content:"";position:absolute;left:-28px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.timeline>li:first-child::before{background:var(--accent)}
+.when{font:400 12px var(--mono);color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin-bottom:4px}
+h3{font:700 21px/1.25 var(--display);margin:0 0 2px;letter-spacing:-.01em}
+.org{color:var(--accent);font-weight:500;margin:0 0 8px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding:0;list-style:none}
+.tags li{font:400 12px/1 var(--mono);padding:6px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.desc{margin:10px 0 0;color:var(--fg);max-width:62ch}
+.edu{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+.edu .org{margin:0}
+.logo{width:72px;height:72px;border-radius:14px;flex:none;box-shadow:var(--shadow)}
+.logo.wd{width:56px;height:56px;border-radius:12px;background:url(../assets/workday.png) center/cover}
