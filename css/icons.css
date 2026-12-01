@@ -1,0 +1,4 @@
+/* Section and skill icons */
+.ico{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--accent-soft);color:var(--accent);margin-bottom:18px}
+.skills dt{display:flex;align-items:center;gap:10px}
+.skills dt svg{flex:none;color:var(--accent)}
