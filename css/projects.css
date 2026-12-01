@@ -1,0 +1,12 @@
+/* Project cards */
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px;min-width:0;
+  transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--accent)}
+.card p{color:var(--muted);margin:0}
+.card a.more{margin-top:auto;padding-top:12px;font:500 13px var(--mono);text-decoration:none}
+.card a.more:hover{text-decoration:underline}
+.card.feature{gap:12px;padding:28px}
+.badge{align-self:flex-start;font:500 12px var(--mono);background:var(--accent);color:var(--accent-fg);padding:6px 12px;border-radius:999px}
+.card.feature h3{display:flex;align-items:center;gap:10px}
