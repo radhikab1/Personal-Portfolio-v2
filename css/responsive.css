@@ -1,0 +1,8 @@
+/* Responsive layout and reduced motion */
+@media (max-width:820px){
+  .profile-header{grid-template-columns:minmax(0,1fr);gap:48px;padding-bottom:48px}
+  .portrait{order:-1;max-width:240px;justify-self:start;margin-right:18px}
+  .sec{grid-template-columns:minmax(0,1fr);gap:24px}
+  .skills>div{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
