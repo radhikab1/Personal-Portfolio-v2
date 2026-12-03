@@ -1,0 +1,9 @@
+/* Accent gradient tokens, background glow and scroll progress bar */
+:root{--accent2:#F08A4B;--glow1:rgba(198,54,95,.16);--glow2:rgba(80,110,230,.14);--glass:rgba(238,241,246,.72)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent2:#FFB26B;--glow1:rgba(255,124,151,.16);--glow2:rgba(90,120,255,.18);--glass:rgba(15,18,32,.72)}}
+:root[data-theme="dark"]{--accent2:#FFB26B;--glow1:rgba(255,124,151,.16);--glow2:rgba(90,120,255,.18);--glass:rgba(15,18,32,.72)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(60% 50% at 88% 4%,var(--glow1),transparent 70%),radial-gradient(55% 45% at 4% 38%,var(--glow2),transparent 70%),radial-gradient(50% 40% at 92% 80%,var(--glow1),transparent 70%)}
+.progress{position:fixed;left:0;right:0;top:0;height:3px;z-index:30;background:linear-gradient(90deg,var(--accent),var(--accent2));transform-origin:0 50%;transform:scaleX(0)}
+@supports (animation-timeline:scroll()){.progress{animation:prog linear both;animation-timeline:scroll(root)}@keyframes prog{to{transform:scaleX(1)}}}
+@media (prefers-reduced-motion:reduce){.progress{display:none}}
