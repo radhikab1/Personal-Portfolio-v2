@@ -1,0 +1,24 @@
+/* Profile header: gradient name, photo frame, floating chips, entrance animation */
+h1 span{background:linear-gradient(100deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.profile-header{padding-block:56px 88px}
+.section-label{display:inline-flex;align-items:center;gap:10px}
+.section-label::before{content:"";width:28px;height:2px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.portrait{max-width:340px}
+.portrait::before{border:0;background:linear-gradient(150deg,var(--accent),var(--accent2));inset:16px -16px -16px 16px;opacity:.9}
+.portrait::after{display:none}
+.portrait .frame{box-shadow:0 30px 60px -28px rgba(22,25,43,.45)}
+.chip{position:absolute;z-index:2;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);
+  box-shadow:var(--shadow);font:500 12px var(--mono);color:var(--fg);white-space:nowrap}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.chip-a{top:28px;left:-36px}
+.chip-b{bottom:36px;right:-30px}
+.chip-b i{background:var(--accent2)}
+@media (prefers-reduced-motion:no-preference){
+  .chip-a{animation:float 6s ease-in-out infinite}.chip-b{animation:float 7s ease-in-out -2s infinite}
+  @keyframes float{50%{transform:translateY(-8px)}}
+  .profile-header>div:first-child>*{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+  .profile-header>div:first-child>*:nth-child(2){animation-delay:.07s}.profile-header>div:first-child>*:nth-child(3){animation-delay:.14s}
+  .profile-header>div:first-child>*:nth-child(4){animation-delay:.21s}.profile-header>div:first-child>*:nth-child(5){animation-delay:.28s}
+  .portrait{animation:rise .9s .1s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}}
+}
