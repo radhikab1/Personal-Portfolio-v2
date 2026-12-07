@@ -1,0 +1,12 @@
+/* Closing contact banner */
+.contact{margin-block:56px 8px;padding:56px 40px;border-radius:32px;border:0;color:#fff;text-align:center;position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#B42B57 0%,#D9475F 50%,#F08A4B 100%)}
+.contact::before{content:"";position:absolute;inset:-40% -10% auto auto;width:60%;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.14);filter:blur(10px)}
+.contact>*{position:relative}
+.contact .section-label{color:#fff;opacity:.9;justify-content:center}
+.contact .section-label::before{background:#fff}
+.contact h2{color:#fff;font-size:clamp(28px,4.4vw,46px);line-height:1.08;max-width:20ch;margin:0 auto 28px;text-wrap:balance;letter-spacing:-.025em}
+.contact-sub{margin:0 auto 28px;color:rgba(255,255,255,.88);max-width:44ch}
+.contact .cta{justify-content:center}
+.btn.light{background:#fff;border-color:#fff;color:#8E1F45}
+@media (hover:hover){.btn.light:hover{background:#16192B;border-color:#16192B;color:#fff;box-shadow:0 12px 24px -10px rgba(0,0,0,.5)}}
