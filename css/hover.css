@@ -1,0 +1,21 @@
+/* Hover effects */
+/* hover effects */
+.timeline>li::before,.timeline h3,.tags li,.stats div,.logo,.ico,.portrait .frame,.skills>div,.skills dt svg,.mark b{transition:transform .2s ease,background .2s ease,color .2s ease,border-color .2s ease,box-shadow .2s ease}
+@media (hover:hover){
+  .timeline>li:hover::before{background:var(--accent);transform:scale(1.35)}
+  .timeline>li:hover h3{color:var(--accent)}
+  .tags li:hover{background:var(--accent);color:var(--accent-fg);transform:translateY(-2px)}
+  .stats div:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:var(--shadow)}
+  .logo:hover{transform:rotate(-6deg) scale(1.1)}
+  .sec:hover .ico{transform:rotate(-8deg) scale(1.08);background:var(--accent);color:var(--accent-fg)}
+  .portrait:hover .frame{transform:translateY(-6px) rotate(-1deg)}
+  .skills>div:hover dt{color:var(--fg)}
+  .skills>div:hover dt svg{transform:scale(1.25)}
+  .mark:hover b{display:inline-block;transform:scale(1.6)}
+  .btn.primary:hover{box-shadow:0 8px 20px -8px var(--accent)}
+  .btn:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-fg);box-shadow:0 8px 20px -8px var(--accent)}
+  .card .more{transition:letter-spacing .2s ease}
+  .card .more:hover{letter-spacing:.06em}
+  .stats div{cursor:default}
+}
+@media (prefers-reduced-motion:reduce){.timeline>li:hover::before,.tags li:hover,.stats div:hover,.logo:hover,.sec:hover .ico,.portrait:hover .frame,.skills>div:hover dt svg,.mark:hover b{transform:none}}
